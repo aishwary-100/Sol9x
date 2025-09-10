@@ -1,0 +1,48 @@
+/* Global Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+body { background: #f4f6f9; color: #333; line-height: 1.6; }
+
+/* Form container */
+.form-container { max-width: 420px; margin: 80px auto; background: #fff; padding: 25px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.08); }
+h2 { text-align: center; margin-bottom: 16px; font-size: 1.6rem; color: #222; }
+
+form input, form select { width: 100%; padding: 11px 12px; margin-bottom: 12px; border: 1px solid #ddd; border-radius: 6px; font-size: 0.95rem; }
+form input:focus, form select:focus { outline: none; border-color: #007bff; box-shadow: 0 0 0 3px rgba(0,123,255,0.08); }
+
+/* Buttons */
+button { display: inline-block; padding: 10px 14px; background: #007bff; color: #fff; border: none; border-radius: 6px; cursor: pointer; font-size: 0.95rem; transition: background 0.18s ease; }
+button:hover { background: #005ec2; }
+
+/* Error */
+.error { color: #d93025; text-align: center; margin-bottom: 10px; }
+
+/* Dashboard */
+.dashboard { max-width: 980px; margin: 40px auto; background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
+.header { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom: 12px; }
+.logout-btn { background:#dc3545; }
+.logout-btn:hover { background:#b52b36; }
+
+/* Add form */
+.add-form { display:flex; gap:10px; flex-wrap:wrap; margin-bottom: 16px; }
+.add-form input { flex:1; min-width:160px; }
+
+/* Table styling */
+.table-container { overflow-x:auto; }
+table { width:100%; border-collapse: collapse; border-radius:8px; overflow:hidden; }
+thead { background:#007bff; color:#fff; }
+th, td { padding:12px 14px; text-align:left; border-bottom:1px solid #eee; }
+/* tr:hover { background:#fbfbfb; } */
+
+/* Actions */
+.actions button { padding:6px 10px; margin-right:6px; border-radius:6px; font-size:0.9rem; cursor:pointer; border:none; }
+.edit-btn { background:#ffc107; color:#000; }
+.edit-btn:hover { background:#e0a800; }
+.delete-btn { background:#dc3545; color:#fff; }
+.delete-btn:hover { background:#b52b36; }
+
+/* Responsive tweaks */
+@media (max-width:640px){
+  .add-form { flex-direction: column; }
+  .form-container { margin: 30px 12px; }
+  .dashboard { margin: 20px 10px; padding: 14px; }
+}
