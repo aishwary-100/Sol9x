@@ -11,7 +11,8 @@ app.use(express.json());
 
 const PORT = process.env.PORT || 5000;
 
-connectDB(process.env.MONGO_URI || 'mongodb://localhost:27017/mern_intern');
+
+connectDB(process.env.MONGO_URI);
 
 app.use('/api/auth', authRoutes);
 app.use('/api/students', studentRoutes);
