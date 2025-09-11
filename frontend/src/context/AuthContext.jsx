@@ -5,7 +5,7 @@ const AuthContext = createContext();
 export function AuthProvider({ children }) {
   const [auth, setAuth] = useState(() => {
     const raw = localStorage.getItem("auth");
-    return raw ? JSON.parse(raw) : null; // { user: {...}, token: "..." }
+    return raw ? JSON.parse(raw) : null; 
   });
 
   useEffect(() => {
