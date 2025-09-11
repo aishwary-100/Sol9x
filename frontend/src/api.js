@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || "https://sol9.onrender.com/api",
+  baseURL: "https://sol9.onrender.com/api",
 });
 
 // attach token automatically
